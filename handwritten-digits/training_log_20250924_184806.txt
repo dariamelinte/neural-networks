@@ -1,0 +1,9 @@
+2025-09-24 18:48:06,225 - INFO - Logging started - Log file: training_log_20250924_184806.txt
+2025-09-24 18:48:06,225 - INFO - ============================================================
+2025-09-24 18:48:06,544 - INFO - Dataset loaded and normalized
+2025-09-24 18:48:06,806 - INFO - Evaluating model on test data...
+2025-09-24 18:48:07,314 - INFO - Test Results:
+2025-09-24 18:48:07,315 - INFO -   - Test Loss: 0.3414
+2025-09-24 18:48:07,315 - INFO -   - Test Accuracy: 0.9835
+2025-09-24 18:48:07,315 - INFO - ============================================================
+2025-09-24 18:48:07,315 - INFO - Training session completed successfully!
